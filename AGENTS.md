@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Land encroachment and river watch. Data: OSM, KNBS.
 
-**Live app:** https://landwatch.streamlit.app  
+**Live app:** https://hifadhi.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
