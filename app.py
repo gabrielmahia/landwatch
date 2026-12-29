@@ -270,7 +270,7 @@ if PAGE == "📍 Encroachment Map":
                     "policy_ref": True, "lat": False, "lon": False},
         zoom=5.5,
         center={"lat": -0.5, "lon": 37.0},
-        map_style="carto-positron",
+        map_style="open-street-map",
         height=500,
         title="Documented riparian encroachments — Kenya",
     )
